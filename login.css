@@ -1,0 +1,95 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(
+        135deg,
+        #0077ff,
+        #00b894
+    );
+}
+
+.login-container{
+    background:white;
+    width:350px;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+.login-container h1{
+    color:#0077ff;
+    margin-bottom:10px;
+}
+
+.login-container h2{
+    margin-bottom:25px;
+    color:#333;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+input{
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+}
+
+input:focus{
+    outline:none;
+    border-color:#0077ff;
+}
+
+.forgot-password{
+    text-align:right;
+    margin-bottom:15px;
+    text-decoration:none;
+    color:#0077ff;
+    font-size:14px;
+}
+
+button{
+    padding:12px;
+    background:#0077ff;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#005fd1;
+}
+
+.register-text{
+    margin-top:20px;
+    color:#555;
+}
+
+.register-text a{
+    text-decoration:none;
+    color:#0077ff;
+    font-weight:bold;
+}
+
+.back-home{
+    margin-top:15px;
+    text-decoration:none;
+    color:#555;
+    font-size:14px;
+}
